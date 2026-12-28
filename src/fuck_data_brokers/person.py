@@ -175,7 +175,11 @@ MORE = [(('california',), DROP_TIP),  # more than brokers: each step is free, an
         (('austria',), 'The free WKO Robinsonliste covers personally addressed advertising mail from address publishers and direct marketing companies based in Austria. '
                        'WKO shares the contact details you register with those firms so they can suppress your address. '
                        'It does not cover unaddressed leaflets, email or companies based abroad. Register yourself at https://www.wko.at/robinsonliste'),
-        (('spain',), 'To limit unwanted advertising, you can sign up for free with Lista Robinson or Lista Stop Publicidad. Registration takes effect from the second month. Under Article 23(4) of the LOPDGDD, direct marketers must check the relevant lists unless you consented to receive their messages. The AEPD links to both lists at https://www.aepd.es/areas-de-actuacion/publicidad-no-deseada')]
+        (('spain',), 'To limit unwanted advertising, you can sign up for free with Lista Robinson or Lista Stop Publicidad. Registration takes effect from the second month. Under Article 23(4) of the LOPDGDD, direct marketers must check the relevant lists unless you consented to receive their messages. The AEPD links to both lists at https://www.aepd.es/areas-de-actuacion/publicidad-no-deseada'),
+        (('brazil',), 'Block telemarketing calls for free with Não Me Perturbe, for phone and TV companies and for banks that offer payroll loans. It can take up to 30 days to work. https://www.naomeperturbe.com.br/'),
+        (('brazil',), 'You can leave the Cadastro Positivo for free (Law No. 12,414/2011, Article 5, item I). Ask any one bureau, such as Quod, and it passes the request to the others. Lenders then stop seeing your payment history, which can change your score. https://www.quod.com.br/cadastro-positivo'),
+        (('brazil',), 'Stop Navegg from collecting your browsing for advertising. Use its opt-out page in each browser you use. https://www.navegg.com/br/politica-de-privacidade/sair-da-rede'),
+        (('brazil',), 'If a company ignores or refuses your request, petition the ANPD for free. It needs a gov.br account and proof that you asked the company first, so keep the letter and any reply. https://www.gov.br/pt-br/servicos/abrir-requerimento-relacionado-a-lgpd')]
 
 
 def more(state):

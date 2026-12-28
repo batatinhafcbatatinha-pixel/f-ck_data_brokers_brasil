@@ -4,7 +4,7 @@ import html
 import json
 import urllib.parse
 
-from . import formcheck, person, records, regions, storage
+from . import formcheck, person, records, regions, screens, storage
 
 
 def refresh_pages(state):
@@ -82,7 +82,8 @@ PAGE = ('<!doctype html><meta charset="utf-8"><meta name="viewport" content="wid
 def write_page(name, title, heading, intro, cards, extra=''):
     path = storage.outbox(name)
     with storage.private_output(path) as page:
-        page.write((PAGE % (title, len(cards), heading, intro, ''.join(cards) + extra) + COPY_SCRIPT).encode('utf-8'))
+        title, heading, intro, body, script = screens.page(name, title, heading, intro, ''.join(cards) + extra, COPY_SCRIPT)
+        page.write((PAGE % (title, len(cards), heading, intro, body) + script).encode('utf-8'))
     return str(path)
 
 
@@ -111,16 +112,16 @@ FILL_SCRIPT = ('(function(d){var host=location.hostname.toLowerCase(),phone="",n
                'function words(e){var t=[e.name,e.id,e.placeholder,e.getAttribute("aria-label"),e.getAttribute("autocomplete")],i;'
                'if(e.labels){for(i=0;i<e.labels.length;i++){t.push(e.labels[i].textContent)}}return t.join(" ").toLowerCase()}'
                'function pick(e){var a=(e.getAttribute("autocomplete")||"").toLowerCase(),w=words(e);'
-               'if(/passport|licen[cs]e|social.?security|\\bssn\\b|\\bsin\\b|birth|\\bdob\\b|account.?(?:number|no\\b|#)|password|\\bpin\\b|card|credit|user.?name|login|company|business|organi[sz]ation|employer/.test(w))return "";'
+               'if(/passport|licen[cs]e|social.?security|\\bssn\\b|\\bsin\\b|birth|\\bdob\\b|account.?(?:number|no\\b|#)|password|senha|\\bcpf\\b|\\bcnpj\\b|\\brg\\b|nascimento|estado.?civil|cart[aã]o|usu[aá]rio|empresa|raz[aã]o.?social|nome.?(?:social|d[aeo]s?\\b)|\\bpin\\b|card|credit|user.?name|login|company|business|organi[sz]ation|employer/.test(w))return "";'
                'if(e.type==="email"||a==="email"||/e-?mail/.test(w))return d.email;'
-               'if(e.type==="tel"||/^tel/.test(a)||/phone|mobile|cell/.test(w))return phone;'
-               'if(/zip|postal|post.?code|street|address/.test(w))return "";'
+               'if(e.type==="tel"||/^tel/.test(a)||/phone|mobile|cell|telefone|celular/.test(w))return phone;'
+               'if(/zip|postal|post.?code|street|address|\\bcep\\b|endere[cç]o|\\brua\\b|bairro|logradouro/.test(w))return "";'
                'if(a==="given-name"||/first.?name|given.?name|fname/.test(w))return d.first;'
-               'if(a==="family-name"||/last.?name|surname|family.?name|lname/.test(w))return d.last;'
-               'if(a==="address-level2"||/\\bcity\\b|\\btown\\b/.test(w))return d.city;'
-               'if(a==="address-level1"||/province|\\bstate\\b|region/.test(w))return d.region;'
-               'if(a==="country-name"||/country/.test(w))return d.country;'
-               'if(a==="name"||/name/.test(w))return d.name;return ""}'
+               'if(a==="family-name"||/last.?name|surname|family.?name|lname|sobrenome/.test(w))return d.last;'
+               'if(a==="address-level2"||/\\bcity\\b|\\btown\\b|\\bcidade\\b|munic[ií]pio/.test(w))return d.city;'
+               'if(a==="address-level1"||/province|\\bstate\\b|region|\\bestado\\b|\\buf\\b/.test(w))return d.region;'
+               'if(a==="country-name"||/country|\\bpa[ií]s\\b/.test(w))return d.country;'
+               'if(a==="name"||/name|\\bnome\\b/.test(w))return d.name;return ""}'
                'function put(e,v){var s=Object.getOwnPropertyDescriptor(Object.getPrototypeOf(e),"value");if(s&&s.set){s.set.call(e,v)}else{e.value=v}'
                'e.dispatchEvent(new Event("input",{bubbles:true}));e.dispatchEvent(new Event("change",{bubbles:true}));e.style.outline="3px solid #000";n++}'
                'document.querySelectorAll("input,textarea").forEach(function(e){var t=(e.type||"").toLowerCase(),v;'

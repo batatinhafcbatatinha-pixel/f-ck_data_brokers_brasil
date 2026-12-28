@@ -4,7 +4,7 @@ import argparse
 import sys
 from contextlib import contextmanager, suppress
 
-from . import commands, errors, kinds, mcp_server, menu, prompts, regions, registry, replies, roster, simplelogin, storage, tracker
+from . import commands, errors, kinds, mcp_server, menu, prompts, regions, registry, replies, roster, screens, simplelogin, storage, tracker
 
 
 def whole_number(text):
@@ -145,6 +145,7 @@ def regional_output(state, force=False):
 
 def run_command(args):
     state = storage.load()
+    screens.use(state)
     if args.command == 'optout-all':
         with regional_output(state, force=True):
             return commands.attempt(lambda: commands.do_optout_all(state, args.preview, args.everyone))

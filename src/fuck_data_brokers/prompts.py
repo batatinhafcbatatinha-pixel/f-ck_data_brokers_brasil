@@ -5,12 +5,13 @@ import json
 import os
 import sys
 
-from . import errors
+from . import errors, screens
 
 
 def confirm_quit():
     try:
-        return input('Are you sure you want to quit? [y/N] ').strip().lower() in ('y', 'yes')
+        question = 'Are you sure you want to quit? [y/N] '
+        return screens.answered(question, input(screens.say(question))).strip().lower() in ('y', 'yes')
     except (KeyboardInterrupt, EOFError):
         return False
 
@@ -75,6 +76,10 @@ def can_ask():
 
 
 def read_prompt(prompt, secret=False):
+    return screens.answered(prompt, typed(screens.question(prompt), secret))
+
+
+def typed(prompt, secret=False):
     if not (sys.stdin.isatty() and sys.stdout.isatty()):
         # getpass hides what is typed at a terminal. Piped input shows nothing to hide, and on Windows getpass waits for
         # console keys that never come, so the answer is read like any other.

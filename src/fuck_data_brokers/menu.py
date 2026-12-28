@@ -1,6 +1,10 @@
 """Manual mode, for humans: the paged menu."""
 
-from . import commands, intro, pages, prompts, roster, storage, tracker
+from contextlib import suppress
+
+from . import commands, errors, intro, pages, prompts, roster, screens, storage, tracker
+
+print = screens.show
 
 
 BANNER = '''
@@ -16,6 +20,8 @@ MENU = [('setup', 'Set up or edit my details', commands.do_setup), ('brokers', '
 
 
 def menu():
+    with suppress(errors.Oops, OSError):  # an unreadable state file is explained when a step needs it
+        screens.use(storage.load())
     try:
         intro.show_first_run_agent()
     except KeyboardInterrupt:  # Ctrl+C skips the intro, not the tool; its own finally gives the cursor back

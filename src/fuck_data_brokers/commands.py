@@ -10,11 +10,14 @@ import sys
 import urllib.request
 from pathlib import Path
 
-from . import VERSION, addresses, batch, cloudmail, coverage, errors, formcheck, inbound, kinds, laws, mailsettings, outbound, pages, person, portuguese, prompts, records, regions, registry, replies, roster, storage, telecom, templates, tracker
+from . import VERSION, addresses, batch, cloudmail, coverage, errors, formcheck, inbound, kinds, laws, mailsettings, outbound, pages, person, portuguese, prompts, records, regions, registry, replies, roster, screens, storage, telecom, templates, tracker
+
+print = screens.show  # known lines in Portuguese for people in Brazil
 
 
 def pick_place(default):
     keys = list(laws.PLACES)
+    default = default or ('brazil' if screens.STATE['on'] else '')
     print('Which location should the tool use for your request? Choose Anywhere else for a general privacy-policy request.')
     for number, key in enumerate(keys, 1):
         label, law = laws.PLACES[key]
@@ -28,6 +31,8 @@ def pick_place(default):
         number = prompts.menu_number(answer, len(keys))
         if number:
             return keys[number - 1]
+        if answer == 'brasil':
+            return 'brazil'
         for key in keys:
             if answer in (key, laws.PLACES[key][0].lower()):
                 return key
@@ -44,6 +49,8 @@ def region_prompt(country):
         return 'State or territory'
     if country in ('ca', 'can', 'canada'):
         return 'Province or territory'
+    if country in ('br', 'bra', 'brazil', 'brasil'):
+        return 'State'
     if country in ('jp', 'jpn', 'japan', '日本'):
         return 'Prefecture'
     return 'County, province, state or other region'
@@ -113,6 +120,7 @@ def do_setup(state, mail=None, remember=False):
             break
         except errors.Oops as problem:
             print('\n' + str(problem) + ' Try again; press Enter to keep an answer.\n')
+    screens.use(state)
     saved, known = state['profile'], person.lookup_emails(state['profile'])
     print('Saved. No street address, no birthday, no ID. They get the minimum.'
           + ('\nEach broker is written from an address of its own at ' + saved['alias_domain'] + ', which it is asked not to add to your records. Letters give brokers '

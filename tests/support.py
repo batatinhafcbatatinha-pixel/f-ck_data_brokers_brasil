@@ -26,7 +26,7 @@ class FdbCase(unittest.TestCase):
 
     def setUp(self):
         self.folder = tempfile.TemporaryDirectory()
-        env = mock.patch.dict(os.environ, {'FDB_HOME': self.folder.name})
+        env = mock.patch.dict(os.environ, {'FDB_HOME': self.folder.name, 'FDB_LANG': 'en'})
         env.start()
         self.addCleanup(env.stop)
         for key in ('FDB_SMTP_HOST', 'FDB_SMTP_PORT', 'FDB_SMTP_SSL', 'FDB_SMTP_PASS', 'FDB_SMTP_USER', 'FDB_IMAP_HOST', 'FDB_IMAP_FOLDERS',
