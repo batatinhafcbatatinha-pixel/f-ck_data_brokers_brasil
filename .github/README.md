@@ -33,13 +33,13 @@ Se a empresa ignorar ou recusar o pedido, você pode [abrir um requerimento na A
 
 ## Quais empresas estão na lista
 
-* **Birôs e consulta de dados:** Assertiva, BigDataCorp, Credilink, Direct Data, Equifax BoaVista, Neoway, Nova Vida TI, Procob, Quod, Serasa, SPC Brasil e Unitfour.
-* **Listas de marketing:** Contact Pró, Contatus, Data Mailing e Data Stone.
+* **Birôs e consulta de dados:** Assertiva, BigDataCorp, Credilink, Direct Data, Equifax BoaVista, Lemit, Neoway, Nova Vida TI, Procob, Quod, Serasa, SPC Brasil e Unitfour.
+* **Listas de marketing:** Contact Pró, Contatus, Data Mailing, Data Stone e Target Data.
 * **Busca de pessoas e processos:** 102 Busca, Escavador e Jusbrasil.
 * **Contatos profissionais:** Ramper. Driva, Econodata, EmpresAqui, Leads2b e Speedio só entram se você digitar **E** na opção A.
 * **De fora, com dados do Brasil:** CallApp, LeadsBlue, Lusha e outras.
 
-O contato de cada empresa foi lido no site dela. Contatus, Data Stone, Direct Data, Jusbrasil e Serasa atendem por formulário: a ferramenta prepara o texto e você envia. A [lista de fontes](../docs/batch-sources.csv) mostra a página de cada uma.
+O contato de cada empresa foi lido no site dela. Contatus, Data Stone, Direct Data, Jusbrasil, Serasa e Target Data atendem por formulário: a ferramenta prepara o texto e você envia. A [lista de fontes](../docs/batch-sources.csv) mostra a página de cada uma.
 
 ## Cuidados
 

@@ -3114,6 +3114,17 @@
         }
       ]
     },
+    "more-lemit": {
+      "name": "Lemit",
+      "sources": [
+        {
+          "markets": [
+            "BR"
+          ],
+          "url": "https://lemitti.com/home"
+        }
+      ]
+    },
     "more-licensedata": {
       "name": "LicenseData",
       "sources": [
@@ -4287,6 +4298,17 @@
             "FR"
           ],
           "url": "https://www.tagadamedia.com/fr/"
+        }
+      ]
+    },
+    "more-target-data": {
+      "name": "Target Data",
+      "sources": [
+        {
+          "markets": [
+            "BR"
+          ],
+          "url": "https://targetdata.com.br/quem-somos/politica-privacidade"
         }
       ]
     },

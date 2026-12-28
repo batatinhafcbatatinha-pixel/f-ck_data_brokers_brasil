@@ -6793,6 +6793,17 @@
    "source": "reported, with evidence",
    "website": "https://www.legendmarketing.ch"
   },
+  "more-lemit": {
+   "email": "privacidade@lemitti.com",
+   "language": "pt",
+   "name": "Lemit",
+   "only": [
+    "brazil"
+   ],
+   "rights_url": "https://lgpd.lemitti.com/form-acessar-privacidade",
+   "source": "reported, with evidence",
+   "website": "https://lemitti.com/"
+  },
   "more-licensedata": {
    "email": "removals@licensedata.org",
    "name": "LicenseData",
@@ -7853,6 +7864,17 @@
    "rights_url": "",
    "source": "reported, with evidence",
    "website": "https://www.tagadamedia.com"
+  },
+  "more-target-data": {
+   "email": "",
+   "language": "pt",
+   "name": "Target Data",
+   "only": [
+    "brazil"
+   ],
+   "rights_url": "https://targetdata.com.br/lgpd/encarregado-de-dados",
+   "source": "reported, with evidence",
+   "website": "https://targetdata.com.br/"
   },
   "more-techsalerator": {
    "email": "info@techsalerator.com",

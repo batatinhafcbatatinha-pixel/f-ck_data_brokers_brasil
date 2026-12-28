@@ -3436,6 +3436,29 @@
    "business": true,
    "checked": "2026-12-28",
    "language": "pt"
+  },
+  {
+   "name": "Lemit",
+   "email": "privacidade@lemitti.com",
+   "website": "https://lemitti.com/",
+   "rights_url": "https://lgpd.lemitti.com/form-acessar-privacidade",
+   "evidence": "https://lemitti.com/home",
+   "only": [
+    "brazil"
+   ],
+   "checked": "2026-12-28",
+   "language": "pt"
+  },
+  {
+   "name": "Target Data",
+   "website": "https://targetdata.com.br/",
+   "rights_url": "https://targetdata.com.br/lgpd/encarregado-de-dados",
+   "evidence": "https://targetdata.com.br/quem-somos/politica-privacidade",
+   "only": [
+    "brazil"
+   ],
+   "checked": "2026-12-28",
+   "language": "pt"
   }
  ],
  "regional": {
@@ -4820,10 +4843,8 @@
   "WaveLeads": "Read 2026-12-23. It sells regional B2B contact data with Thailand named among its markets, but no Thailand dataset page with fields and counts was read.",
   "Mais Dados": "Read 2026-12-28. A cloud and business software company; its site offers no list of people.",
   "BuscJá": "Read 2026-12-28. A directory of companies built from the public CNPJ register; its removal page takes requests about a company.",
-  "Target Data": "Tried 2026-12-28. Its site refused to open (403), so no privacy address could be read.",
-  "Lemit": "Tried 2026-12-28. Its site did not open, so no privacy address could be read.",
-  "CNPJá": "Tried 2026-12-28. Its site only showed a visitor check, so no privacy address could be read.",
-  "Consulta Sócio": "Tried 2026-12-28. Its site did not answer, so no privacy address could be read.",
+  "CNPJá": "Tried 2026-12-28, also in an ordinary browser. Its site stayed on a visitor check, so no privacy address could be read.",
+  "Consulta Sócio": "Tried 2026-12-28, also in an ordinary browser. Its server was down (error 522), so no privacy address could be read.",
   "Casa dos Dados": "Read 2026-12-28. Company records from the public CNPJ register; no privacy contact was found on its site.",
   "Navegg": "Read 2026-12-28. Advertising audiences by browser. Its own opt-out page works per browser and is named under \"more\"."
  },

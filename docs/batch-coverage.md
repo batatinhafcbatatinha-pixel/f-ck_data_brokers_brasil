@@ -12,7 +12,7 @@ Run `python fuck_data_brokers.py optout-all --preview` to see eligible names, em
 * Missing geographic restrictions never qualify a broker. An EEA-wide preview without a country requires evidence across all 30 countries. The US-wide list requires nationwide coverage. Choosing a state or country adds local entries. **Anywhere else** requires a recognised country or territory. It never means every broker.
 * The source table uses two-letter market codes, plus `US-XX` for a US state or DC and `CA-QC` for Quebec. `CA` means Canada. US nationwide entries apply to states. DC needs its own listing. Market codes, registration IDs and provider names can repeat when the evidence differs.
 
-The review includes **939 distinct service records** across all locations, including 922 available outside the original four markets. A provider can have several routes. The counts below overlap and should not be added together.
+The review includes **941 distinct service records** across all locations, including 924 available outside the original four markets. A provider can have several routes. The counts below overlap and should not be added together.
 
 ## Setup locations
 
@@ -44,7 +44,7 @@ The review includes **939 distinct service records** across all locations, inclu
 | Spain | 19 | 3 | 0 |
 | Austria | 5 | 0 | 0 |
 | United Kingdom | 41 | 6 | 0 |
-| Brazil | 17 | 6 | 0 |
+| Brazil | 18 | 7 | 0 |
 | Australia | 10 | 5 | 0 |
 | New Zealand | 5 | 1 | 0 |
 | Switzerland | 9 | 1 | 0 |
