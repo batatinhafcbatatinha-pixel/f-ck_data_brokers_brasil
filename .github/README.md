@@ -33,6 +33,8 @@ Se a empresa ignorar ou recusar o pedido, você pode [abrir um requerimento na A
 
 ## Quais empresas estão na lista
 
+São **27 empresas brasileiras**, além das de fora que têm dados do Brasil. Dessas, 22 entram direto na opção A e 5 só entram com **E**.
+
 * **Birôs e consulta de dados:** Assertiva, BigDataCorp, Credilink, Direct Data, Equifax BoaVista, Lemit, Neoway, Nova Vida TI, Procob, Quod, Serasa, SPC Brasil e Unitfour.
 * **Listas de marketing:** Contact Pró, Contatus, Data Mailing, Data Stone e Target Data.
 * **Busca de pessoas e processos:** 102 Busca, Escavador e Jusbrasil.
