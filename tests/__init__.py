@@ -7,3 +7,6 @@ from pathlib import Path
 
 # The tests run on a plain download, with nothing installed: the tool's code is in src/.
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'src'))
+import os
+
+os.environ['FDB_LANG'] = 'en'  # the tests read English screens, whatever language this computer is set to

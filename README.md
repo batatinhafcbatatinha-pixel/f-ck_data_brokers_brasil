@@ -18,7 +18,7 @@
 
 Are you a data broker? [Read this](https://garrettstimpson.ca/posts/2026/12/18/dear-data-brokers/)
 
-**Mora no Brasil? [Comece por aqui, em português](README.pt-BR.md).**
+**Mora no Brasil? [Comece por aqui, em português](.github/README.md).**
 
 > **Free and open source, for anyone to use. By using it you accept the [policy](policy.md):** you send the letters and you are responsible for them. The people who make this tool are not responsible for how anyone uses it.
 
