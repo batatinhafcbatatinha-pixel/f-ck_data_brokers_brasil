@@ -4842,6 +4842,17 @@
    "source": "california registry",
    "website": "https://www.tracerfy.com"
   },
+  "more-102-busca": {
+   "email": "privacidade@102busca.com.br",
+   "language": "pt",
+   "name": "102 Busca",
+   "only": [
+    "brazil"
+   ],
+   "rights_url": "https://102busca.com.br/politica-de-privacidade/",
+   "source": "reported, with evidence",
+   "website": "https://102busca.com.br/"
+  },
   "more-1819-mi-lar": {
    "email": "1819@1819.is",
    "name": "1819 miðlar",
@@ -5583,6 +5594,17 @@
    "source": "reported, with evidence",
    "website": "https://conexum.com.au"
   },
+  "more-contact-pr": {
+   "email": "lgpd@contactpro.com.br",
+   "language": "pt",
+   "name": "Contact Pró",
+   "only": [
+    "brazil"
+   ],
+   "rights_url": "https://www.contactpro.com.br/lgpd/",
+   "source": "reported, with evidence",
+   "website": "https://www.contactpro.com.br/"
+  },
   "more-contatus": {
    "email": "",
    "language": "pt",
@@ -5673,6 +5695,17 @@
    "rights_url": "https://www.creative-flow.co.uk/privacy-policy/",
    "source": "reported, with evidence",
    "website": "https://www.creative-flow.co.uk"
+  },
+  "more-credilink": {
+   "email": "dpo@credilink.com.br",
+   "language": "pt",
+   "name": "Credilink",
+   "only": [
+    "brazil"
+   ],
+   "rights_url": "https://www.credilink.com.br/fale-com-o-dpo/",
+   "source": "reported, with evidence",
+   "website": "https://www.credilink.com.br/"
   },
   "more-creditsafe-uk-trace": {
    "email": "help@creditsafeuk.com",
@@ -5815,6 +5848,17 @@
    "source": "reported, with evidence",
    "website": "https://dsadata.com.au"
   },
+  "more-data-stone": {
+   "email": "",
+   "language": "pt",
+   "name": "Data Stone",
+   "only": [
+    "brazil"
+   ],
+   "rights_url": "https://www.datastone.com.br/lgpd",
+   "source": "reported, with evidence",
+   "website": "https://www.datastone.com.br/"
+  },
   "more-databroker": {
    "email": "compliance@data-broker.co.uk",
    "name": "Databroker Ltd",
@@ -5915,6 +5959,17 @@
    "source": "reported, with evidence",
    "website": "https://www.postdirekt.de"
   },
+  "more-direct-data": {
+   "email": "",
+   "language": "pt",
+   "name": "Direct Data",
+   "only": [
+    "brazil"
+   ],
+   "rights_url": "https://www.directd.com.br/ouvidoria",
+   "source": "reported, with evidence",
+   "website": "https://www.directd.com.br/"
+  },
   "more-direct100": {
    "email": "geral@direct100.mobi",
    "name": "Direct100",
@@ -5965,6 +6020,18 @@
    "rights_url": "",
    "source": "reported, with evidence",
    "website": "https://dp-it.at"
+  },
+  "more-driva": {
+   "business": true,
+   "email": "dpo@driva.com.br",
+   "language": "pt",
+   "name": "Driva",
+   "only": [
+    "brazil"
+   ],
+   "rights_url": "https://www.driva.io/lgpd",
+   "source": "reported, with evidence",
+   "website": "https://www.driva.io/"
   },
   "more-drunk-drivers-drunkdrivers-org": {
    "email": "",
@@ -6047,6 +6114,18 @@
    "source": "reported, with evidence",
    "website": "https://www.dnb.com/no/"
   },
+  "more-econodata": {
+   "business": true,
+   "email": "dpo@econodata.com.br",
+   "language": "pt",
+   "name": "Econodata",
+   "only": [
+    "brazil"
+   ],
+   "rights_url": "https://www.econodata.com.br/politica-de-privacidade",
+   "source": "reported, with evidence",
+   "website": "https://www.econodata.com.br/"
+  },
   "more-edictalys-optinplay": {
    "email": "contact@edictalys.fr",
    "name": "EDICTALYS (OptinPlay)",
@@ -6095,6 +6174,18 @@
    "source": "reported, with evidence",
    "website": "https://emailmovers.com"
   },
+  "more-empresaqui": {
+   "business": true,
+   "email": "juridico@empresaqui.com",
+   "language": "pt",
+   "name": "EmpresAqui",
+   "only": [
+    "brazil"
+   ],
+   "rights_url": "https://www.empresaqui.com.br/politica.php",
+   "source": "reported, with evidence",
+   "website": "https://www.empresaqui.com.br/"
+  },
   "more-epsilon-international-uk-abacus": {
    "email": "nomail@epsilon.com",
    "name": "Epsilon International UK Ltd (Abacus)",
@@ -6115,6 +6206,17 @@
    "source": "reported, with evidence",
    "website": "https://www.equifax.com.au"
   },
+  "more-equifax-boavista": {
+   "email": "bvs_dpo@equifax.com",
+   "language": "pt",
+   "name": "Equifax BoaVista",
+   "only": [
+    "brazil"
+   ],
+   "rights_url": "https://www.equifax.com.br/legal/termo-de-uso-e-aviso-de-privacidade/",
+   "source": "reported, with evidence",
+   "website": "https://www.equifax.com.br/"
+  },
   "more-esb-connect-opt-me-in": {
    "email": "data@esbconnect.com",
    "name": "ESB Connect Limited (Opt-Me-In)",
@@ -6124,6 +6226,17 @@
    "rights_url": "",
    "source": "reported, with evidence",
    "website": "https://opt-me-in.com"
+  },
+  "more-escavador": {
+   "email": "dpo@escavador.com",
+   "language": "pt",
+   "name": "Escavador",
+   "only": [
+    "brazil"
+   ],
+   "rights_url": "https://www.escavador.com/solicitacao-dados-pessoais",
+   "source": "reported, with evidence",
+   "website": "https://www.escavador.com/"
   },
   "more-experian-australia-pty-marketing-services": {
    "email": "",
@@ -6530,6 +6643,17 @@
    "source": "reported, with evidence",
    "website": "https://www.judyrecords.com"
   },
+  "more-jusbrasil": {
+   "email": "",
+   "language": "pt",
+   "name": "Jusbrasil",
+   "only": [
+    "brazil"
+   ],
+   "rights_url": "https://privacidade-jusbrasil.zendesk.com/hc/pt-br/requests/new",
+   "source": "reported, with evidence",
+   "website": "https://www.jusbrasil.com.br/"
+  },
   "more-justdial": {
    "email": "privacy@justdial.com",
    "name": "Justdial",
@@ -6628,6 +6752,18 @@
    "rights_url": "https://leadit-online.se/kontakta-oss/",
    "source": "reported, with evidence",
    "website": "https://leadit-online.se"
+  },
+  "more-leads2b": {
+   "business": true,
+   "email": "dpo@leads2b.com",
+   "language": "pt",
+   "name": "Leads2b",
+   "only": [
+    "brazil"
+   ],
+   "rights_url": "https://leads2b.com/suporte/dpo/",
+   "source": "reported, with evidence",
+   "website": "https://leads2b.com/"
   },
   "more-leadsblue-leadsblue-com": {
    "email": "contact@leadsblue.com",
@@ -6913,6 +7049,17 @@
    "source": "reported, with evidence",
    "website": "https://www.nationalcellulardirectory.com"
   },
+  "more-neoway": {
+   "email": "encarregadodedados@b3.com.br",
+   "language": "pt",
+   "name": "Neoway",
+   "only": [
+    "brazil"
+   ],
+   "rights_url": "https://www.neoway.com.br/exercer-seus-direitos",
+   "source": "reported, with evidence",
+   "website": "https://www.neoway.com.br/"
+  },
   "more-nkreeger-com": {
    "email": "",
    "name": "NKReeGer.com",
@@ -6952,6 +7099,17 @@
    "rights_url": "",
    "source": "reported, with evidence",
    "website": "https://northamericandirectmarketing.com"
+  },
+  "more-nova-vida-ti": {
+   "email": "dpo@novavidati.com.br",
+   "language": "pt",
+   "name": "Nova Vida TI",
+   "only": [
+    "brazil"
+   ],
+   "rights_url": "https://novavidati.com.br/hub-privacidade",
+   "source": "reported, with evidence",
+   "website": "https://novavidati.com.br/"
   },
   "more-ohio-resident-database": {
    "email": "",
@@ -7170,6 +7328,17 @@
    "source": "reported, with evidence",
    "website": "https://www.prismamedia.com"
   },
+  "more-procob": {
+   "email": "dpo@procob.com",
+   "language": "pt",
+   "name": "Procob",
+   "only": [
+    "brazil"
+   ],
+   "rights_url": "https://www.procob.com/aviso-de-privacidade/",
+   "source": "reported, with evidence",
+   "website": "https://www.procob.com/"
+  },
   "more-propertyiq": {
    "email": "privacy@propertyiq.com",
    "name": "PropertyIQ",
@@ -7353,6 +7522,17 @@
    "rights_url": "https://dashboard.mypublicrecords.us/opt-out",
    "source": "reported, with evidence",
    "website": "https://www.publicrecords.us"
+  },
+  "more-quod": {
+   "email": "encarregado.dedados@quod.com.br",
+   "language": "pt",
+   "name": "Quod",
+   "only": [
+    "brazil"
+   ],
+   "rights_url": "https://www.quod.com.br/politica-de-privacidade",
+   "source": "reported, with evidence",
+   "website": "https://www.quod.com.br/"
   },
   "more-ramper-desenvolvimento-de-software-ltda": {
    "email": "privacidade@ramper.com.br",
@@ -7591,6 +7771,29 @@
    "source": "reported, with evidence",
    "website": "https://comprarbasesdedatos.com"
   },
+  "more-spc-brasil": {
+   "email": "lgpd.encarregado@spcbrasil.com.br",
+   "language": "pt",
+   "name": "SPC Brasil",
+   "only": [
+    "brazil"
+   ],
+   "rights_url": "https://www.spcbrasil.com.br/lgpd/politicas",
+   "source": "reported, with evidence",
+   "website": "https://www.spcbrasil.com.br/"
+  },
+  "more-speedio": {
+   "business": true,
+   "email": "dpo@speedio.com.br",
+   "language": "pt",
+   "name": "Speedio",
+   "only": [
+    "brazil"
+   ],
+   "rights_url": "https://speedio.com.br/politica-de-privacidade-de-dados-e-seguranca-da-informacao/",
+   "source": "reported, with evidence",
+   "website": "https://www.speedio.com.br/"
+  },
   "more-sprouts-ai": {
    "business": true,
    "email": "privacy@sprouts.ai",
@@ -7782,6 +7985,17 @@
    "rights_url": "",
    "source": "reported, with evidence",
    "website": "https://www.twentyci.co.uk"
+  },
+  "more-unitfour": {
+   "email": "dpo@unitfour.com.br",
+   "language": "pt",
+   "name": "Unitfour",
+   "only": [
+    "brazil"
+   ],
+   "rights_url": "https://unitfour.com.br/politica-de-privacidade",
+   "source": "reported, with evidence",
+   "website": "https://unitfour.com.br/"
   },
   "more-unleadmited-s-r-l": {
    "email": "dpo@unleadmitedsrl.com",

@@ -3206,6 +3206,236 @@
     "uk"
    ],
    "checked": "2026-12-16"
+  },
+  {
+   "name": "Equifax BoaVista",
+   "email": "bvs_dpo@equifax.com",
+   "website": "https://www.equifax.com.br/",
+   "rights_url": "https://www.equifax.com.br/legal/termo-de-uso-e-aviso-de-privacidade/",
+   "evidence": "https://www.equifax.com.br/legal/termo-de-uso-e-aviso-de-privacidade/",
+   "only": [
+    "brazil"
+   ],
+   "checked": "2026-12-28",
+   "language": "pt"
+  },
+  {
+   "name": "SPC Brasil",
+   "email": "lgpd.encarregado@spcbrasil.com.br",
+   "website": "https://www.spcbrasil.com.br/",
+   "rights_url": "https://www.spcbrasil.com.br/lgpd/politicas",
+   "evidence": "https://www.spcbrasil.com.br/",
+   "only": [
+    "brazil"
+   ],
+   "checked": "2026-12-28",
+   "language": "pt"
+  },
+  {
+   "name": "Quod",
+   "email": "encarregado.dedados@quod.com.br",
+   "website": "https://www.quod.com.br/",
+   "rights_url": "https://www.quod.com.br/politica-de-privacidade",
+   "evidence": "https://www.quod.com.br/politica-de-privacidade",
+   "only": [
+    "brazil"
+   ],
+   "checked": "2026-12-28",
+   "language": "pt"
+  },
+  {
+   "name": "Neoway",
+   "email": "encarregadodedados@b3.com.br",
+   "website": "https://www.neoway.com.br/",
+   "rights_url": "https://www.neoway.com.br/exercer-seus-direitos",
+   "evidence": "https://www.neoway.com.br/",
+   "only": [
+    "brazil"
+   ],
+   "checked": "2026-12-28",
+   "language": "pt"
+  },
+  {
+   "name": "Procob",
+   "email": "dpo@procob.com",
+   "website": "https://www.procob.com/",
+   "rights_url": "https://www.procob.com/aviso-de-privacidade/",
+   "evidence": "https://www.procob.com/sobre-nos/",
+   "only": [
+    "brazil"
+   ],
+   "checked": "2026-12-28",
+   "language": "pt"
+  },
+  {
+   "name": "Unitfour",
+   "email": "dpo@unitfour.com.br",
+   "website": "https://unitfour.com.br/",
+   "rights_url": "https://unitfour.com.br/politica-de-privacidade",
+   "evidence": "https://unitfour.com.br/",
+   "only": [
+    "brazil"
+   ],
+   "checked": "2026-12-28",
+   "language": "pt"
+  },
+  {
+   "name": "Nova Vida TI",
+   "email": "dpo@novavidati.com.br",
+   "website": "https://novavidati.com.br/",
+   "rights_url": "https://novavidati.com.br/hub-privacidade",
+   "evidence": "https://novavidati.com.br/",
+   "only": [
+    "brazil"
+   ],
+   "checked": "2026-12-28",
+   "language": "pt"
+  },
+  {
+   "name": "Credilink",
+   "email": "dpo@credilink.com.br",
+   "website": "https://www.credilink.com.br/",
+   "rights_url": "https://www.credilink.com.br/fale-com-o-dpo/",
+   "evidence": "https://www.credilink.com.br/politicas-de-privacidade/",
+   "only": [
+    "brazil"
+   ],
+   "checked": "2026-12-28",
+   "language": "pt"
+  },
+  {
+   "name": "Direct Data",
+   "website": "https://www.directd.com.br/",
+   "rights_url": "https://www.directd.com.br/ouvidoria",
+   "evidence": "https://www.directd.com.br/",
+   "only": [
+    "brazil"
+   ],
+   "checked": "2026-12-28",
+   "language": "pt"
+  },
+  {
+   "name": "Data Stone",
+   "website": "https://www.datastone.com.br/",
+   "rights_url": "https://www.datastone.com.br/lgpd",
+   "evidence": "https://www.datastone.com.br/stone-station-b2c",
+   "only": [
+    "brazil"
+   ],
+   "checked": "2026-12-28",
+   "language": "pt"
+  },
+  {
+   "name": "Contact Pró",
+   "email": "lgpd@contactpro.com.br",
+   "website": "https://www.contactpro.com.br/",
+   "rights_url": "https://www.contactpro.com.br/lgpd/",
+   "evidence": "https://www.contactpro.com.br/",
+   "only": [
+    "brazil"
+   ],
+   "checked": "2026-12-28",
+   "language": "pt"
+  },
+  {
+   "name": "Escavador",
+   "email": "dpo@escavador.com",
+   "website": "https://www.escavador.com/",
+   "rights_url": "https://www.escavador.com/solicitacao-dados-pessoais",
+   "evidence": "https://www.escavador.com/",
+   "only": [
+    "brazil"
+   ],
+   "checked": "2026-12-28",
+   "language": "pt"
+  },
+  {
+   "name": "Jusbrasil",
+   "website": "https://www.jusbrasil.com.br/",
+   "rights_url": "https://privacidade-jusbrasil.zendesk.com/hc/pt-br/requests/new",
+   "evidence": "https://www.jusbrasil.com.br/politica-de-privacidade",
+   "only": [
+    "brazil"
+   ],
+   "checked": "2026-12-28",
+   "language": "pt"
+  },
+  {
+   "name": "102 Busca",
+   "email": "privacidade@102busca.com.br",
+   "website": "https://102busca.com.br/",
+   "rights_url": "https://102busca.com.br/politica-de-privacidade/",
+   "evidence": "https://102busca.com.br/",
+   "only": [
+    "brazil"
+   ],
+   "checked": "2026-12-28",
+   "language": "pt"
+  },
+  {
+   "name": "Speedio",
+   "email": "dpo@speedio.com.br",
+   "website": "https://www.speedio.com.br/",
+   "rights_url": "https://speedio.com.br/politica-de-privacidade-de-dados-e-seguranca-da-informacao/",
+   "evidence": "https://www.speedio.com.br/",
+   "only": [
+    "brazil"
+   ],
+   "business": true,
+   "checked": "2026-12-28",
+   "language": "pt"
+  },
+  {
+   "name": "Leads2b",
+   "email": "dpo@leads2b.com",
+   "website": "https://leads2b.com/",
+   "rights_url": "https://leads2b.com/suporte/dpo/",
+   "evidence": "https://leads2b.com/",
+   "only": [
+    "brazil"
+   ],
+   "business": true,
+   "checked": "2026-12-28",
+   "language": "pt"
+  },
+  {
+   "name": "EmpresAqui",
+   "email": "juridico@empresaqui.com",
+   "website": "https://www.empresaqui.com.br/",
+   "rights_url": "https://www.empresaqui.com.br/politica.php",
+   "evidence": "https://www.empresaqui.com.br/",
+   "only": [
+    "brazil"
+   ],
+   "business": true,
+   "checked": "2026-12-28",
+   "language": "pt"
+  },
+  {
+   "name": "Econodata",
+   "email": "dpo@econodata.com.br",
+   "website": "https://www.econodata.com.br/",
+   "rights_url": "https://www.econodata.com.br/politica-de-privacidade",
+   "evidence": "https://www.econodata.com.br/",
+   "only": [
+    "brazil"
+   ],
+   "business": true,
+   "checked": "2026-12-28",
+   "language": "pt"
+  },
+  {
+   "name": "Driva",
+   "email": "dpo@driva.com.br",
+   "website": "https://www.driva.io/",
+   "rights_url": "https://www.driva.io/lgpd",
+   "evidence": "https://www.driva.io/",
+   "only": [
+    "brazil"
+   ],
+   "business": true,
+   "checked": "2026-12-28",
+   "language": "pt"
   }
  ],
  "regional": {
@@ -4587,7 +4817,15 @@
   "Luna Park Media": "Read 2026-12-23. A Singapore agency that offers Thai B2C leads for campaign work; its privacy policy covers its own site users and names no contact for the people on those leads.",
   "Companydatabase": "Read 2026-12-23. It sells Thai company and factory contact lists; the only contact read is a Gmail address, and nothing on the site takes a privacy request.",
   "Marketing Expert 1": "Read 2026-12-23. It sells Thai consumer and business lists, and describes them as sourced from the same research and surveys other brokers describe; the only contact read is a Gmail address.",
-  "WaveLeads": "Read 2026-12-23. It sells regional B2B contact data with Thailand named among its markets, but no Thailand dataset page with fields and counts was read."
+  "WaveLeads": "Read 2026-12-23. It sells regional B2B contact data with Thailand named among its markets, but no Thailand dataset page with fields and counts was read.",
+  "Mais Dados": "Read 2026-12-28. A cloud and business software company; its site offers no list of people.",
+  "BuscJá": "Read 2026-12-28. A directory of companies built from the public CNPJ register; its removal page takes requests about a company.",
+  "Target Data": "Tried 2026-12-28. Its site refused to open (403), so no privacy address could be read.",
+  "Lemit": "Tried 2026-12-28. Its site did not open, so no privacy address could be read.",
+  "CNPJá": "Tried 2026-12-28. Its site only showed a visitor check, so no privacy address could be read.",
+  "Consulta Sócio": "Tried 2026-12-28. Its site did not answer, so no privacy address could be read.",
+  "Casa dos Dados": "Read 2026-12-28. Company records from the public CNPJ register; no privacy contact was found on its site.",
+  "Navegg": "Read 2026-12-28. Advertising audiences by browser. Its own opt-out page works per browser and is named under \"more\"."
  },
  "dead": {
   "americantresurytaxsolutions@gmail.com": "Checked 2026-11-29. Gmail answers 550 5.1.1: the account does not exist. Texas lists it for American Treasury Tax Solutions; see \"found\".",

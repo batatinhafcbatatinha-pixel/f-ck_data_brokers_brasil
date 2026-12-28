@@ -541,6 +541,17 @@
         }
       ]
     },
+    "more-102-busca": {
+      "name": "102 Busca",
+      "sources": [
+        {
+          "markets": [
+            "BR"
+          ],
+          "url": "https://102busca.com.br/"
+        }
+      ]
+    },
     "more-1819-mi-lar": {
       "name": "1819 miðlar",
       "sources": [
@@ -1495,6 +1506,17 @@
         }
       ]
     },
+    "more-contact-pr": {
+      "name": "Contact Pró",
+      "sources": [
+        {
+          "markets": [
+            "BR"
+          ],
+          "url": "https://www.contactpro.com.br/"
+        }
+      ]
+    },
     "more-contatus": {
       "name": "Contatus",
       "sources": [
@@ -1571,6 +1593,17 @@
             "GB"
           ],
           "url": "https://www.creative-flow.co.uk/privacy-policy/"
+        }
+      ]
+    },
+    "more-credilink": {
+      "name": "Credilink",
+      "sources": [
+        {
+          "markets": [
+            "BR"
+          ],
+          "url": "https://www.credilink.com.br/politicas-de-privacidade/"
         }
       ]
     },
@@ -1708,6 +1741,17 @@
         }
       ]
     },
+    "more-data-stone": {
+      "name": "Data Stone",
+      "sources": [
+        {
+          "markets": [
+            "BR"
+          ],
+          "url": "https://www.datastone.com.br/stone-station-b2c"
+        }
+      ]
+    },
     "more-databroker": {
       "name": "Databroker Ltd",
       "sources": [
@@ -1831,6 +1875,17 @@
         }
       ]
     },
+    "more-direct-data": {
+      "name": "Direct Data",
+      "sources": [
+        {
+          "markets": [
+            "BR"
+          ],
+          "url": "https://www.directd.com.br/"
+        }
+      ]
+    },
     "more-direct100": {
       "name": "Direct100",
       "sources": [
@@ -1885,6 +1940,17 @@
             "AT"
           ],
           "url": "https://dp-it.at/datenschutz/"
+        }
+      ]
+    },
+    "more-driva": {
+      "name": "Driva",
+      "sources": [
+        {
+          "markets": [
+            "BR"
+          ],
+          "url": "https://www.driva.io/"
         }
       ]
     },
@@ -2230,6 +2296,17 @@
         }
       ]
     },
+    "more-econodata": {
+      "name": "Econodata",
+      "sources": [
+        {
+          "markets": [
+            "BR"
+          ],
+          "url": "https://www.econodata.com.br/"
+        }
+      ]
+    },
     "more-edictalys-optinplay": {
       "name": "EDICTALYS (OptinPlay)",
       "sources": [
@@ -2292,6 +2369,17 @@
         }
       ]
     },
+    "more-empresaqui": {
+      "name": "EmpresAqui",
+      "sources": [
+        {
+          "markets": [
+            "BR"
+          ],
+          "url": "https://www.empresaqui.com.br/"
+        }
+      ]
+    },
     "more-epsilon-international-uk-abacus": {
       "name": "Epsilon International UK Ltd (Abacus)",
       "sources": [
@@ -2314,6 +2402,17 @@
         }
       ]
     },
+    "more-equifax-boavista": {
+      "name": "Equifax BoaVista",
+      "sources": [
+        {
+          "markets": [
+            "BR"
+          ],
+          "url": "https://www.equifax.com.br/legal/termo-de-uso-e-aviso-de-privacidade/"
+        }
+      ]
+    },
     "more-esb-connect-opt-me-in": {
       "name": "ESB Connect Limited (Opt-Me-In)",
       "sources": [
@@ -2322,6 +2421,17 @@
             "GB"
           ],
           "url": "https://opt-me-in.com/privacy-policy/"
+        }
+      ]
+    },
+    "more-escavador": {
+      "name": "Escavador",
+      "sources": [
+        {
+          "markets": [
+            "BR"
+          ],
+          "url": "https://www.escavador.com/"
         }
       ]
     },
@@ -2680,6 +2790,17 @@
         }
       ]
     },
+    "more-jusbrasil": {
+      "name": "Jusbrasil",
+      "sources": [
+        {
+          "markets": [
+            "BR"
+          ],
+          "url": "https://www.jusbrasil.com.br/politica-de-privacidade"
+        }
+      ]
+    },
     "more-justdial": {
       "name": "Justdial",
       "sources": [
@@ -2857,6 +2978,17 @@
             "SE"
           ],
           "url": "https://leadit-online.se/adressregister-privatpersoner/"
+        }
+      ]
+    },
+    "more-leads2b": {
+      "name": "Leads2b",
+      "sources": [
+        {
+          "markets": [
+            "BR"
+          ],
+          "url": "https://leads2b.com/"
         }
       ]
     },
@@ -3508,6 +3640,17 @@
         }
       ]
     },
+    "more-neoway": {
+      "name": "Neoway",
+      "sources": [
+        {
+          "markets": [
+            "BR"
+          ],
+          "url": "https://www.neoway.com.br/"
+        }
+      ]
+    },
     "more-nkreeger-com": {
       "name": "NKReeGer.com",
       "sources": [
@@ -3528,6 +3671,17 @@
             "CA"
           ],
           "url": "https://northamericandirectmarketing.com/services"
+        }
+      ]
+    },
+    "more-nova-vida-ti": {
+      "name": "Nova Vida TI",
+      "sources": [
+        {
+          "markets": [
+            "BR"
+          ],
+          "url": "https://novavidati.com.br/"
         }
       ]
     },
@@ -3688,6 +3842,17 @@
         }
       ]
     },
+    "more-procob": {
+      "name": "Procob",
+      "sources": [
+        {
+          "markets": [
+            "BR"
+          ],
+          "url": "https://www.procob.com/sobre-nos/"
+        }
+      ]
+    },
     "more-propertyrec": {
       "enforce_market": true,
       "instructions": "Choose your own name and location, phone or property address. Suppress only the listing that matches you. The original public record remains.",
@@ -3763,6 +3928,17 @@
           ],
           "note": "US directory with states and DC in its search selector.",
           "url": "https://www.publicrecords.us"
+        }
+      ]
+    },
+    "more-quod": {
+      "name": "Quod",
+      "sources": [
+        {
+          "markets": [
+            "BR"
+          ],
+          "url": "https://www.quod.com.br/politica-de-privacidade"
         }
       ]
     },
@@ -4022,6 +4198,28 @@
         }
       ]
     },
+    "more-spc-brasil": {
+      "name": "SPC Brasil",
+      "sources": [
+        {
+          "markets": [
+            "BR"
+          ],
+          "url": "https://www.spcbrasil.com.br/"
+        }
+      ]
+    },
+    "more-speedio": {
+      "name": "Speedio",
+      "sources": [
+        {
+          "markets": [
+            "BR"
+          ],
+          "url": "https://www.speedio.com.br/"
+        }
+      ]
+    },
     "more-sprouts-ai": {
       "enforce_market": true,
       "name": "Sprouts.ai",
@@ -4260,6 +4458,17 @@
             "GB"
           ],
           "url": "https://www.twentyci.co.uk/data-privacy-policy/"
+        }
+      ]
+    },
+    "more-unitfour": {
+      "name": "Unitfour",
+      "sources": [
+        {
+          "markets": [
+            "BR"
+          ],
+          "url": "https://unitfour.com.br/"
         }
       ]
     },
