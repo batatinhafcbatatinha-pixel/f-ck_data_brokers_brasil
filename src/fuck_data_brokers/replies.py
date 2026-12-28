@@ -3,7 +3,7 @@
 import json
 import re
 
-from . import addresses, clock, errors, formcheck, inbound, laws, outbound, person, portuguese, records, regions, registry, storage, telecom, templates, tracker
+from . import addresses, clock, errors, formcheck, inbound, laws, outbound, person, portuguese, portuguese_replies, records, regions, registry, storage, telecom, templates, tracker
 
 
 # A listing can disappear while the broker still keeps the data (issue 157).
@@ -768,6 +768,14 @@ def classify(text, learned=(), automatic=False, *, letter='', company=''):
             said[kind] = None if kind in NOT_IF and re.search(NOT_IF[kind], checked) else set_aside(kind, flat) if kind in SET_ASIDE else flat
         return said[kind]
     def built_in():
+        kind = in_english()
+        # A Portuguese reply: its demand or refusal also wins over an English line in it that would close the request.
+        theirs = portuguese_replies.read(flat) if kind in ('unclear', 'received', 'done', 'no_record', 'suppressed') else ''
+        if theirs and (kind in ('unclear', 'received') or theirs in HOLDS_OPEN):
+            return 'received' if theirs == 'refused' and automatic else theirs
+        return kind
+
+    def in_english():
         fallback = 'unclear'
         for kind, pattern in REPLY_RULES:
             if words_for(kind) is not None and re.search(pattern, words_for(kind)):
@@ -915,8 +923,8 @@ ALL_ADDRESSES = r'\b(?:the |all |each of the |every )?(?:other )?(?:e-?mail )?ad
 # it is no answer about that address.
 AN_ADDRESS = r'(?<![\w.+-])[\w.+-]{1,64}@[\w-]{1,63}(?:\.[\w-]{1,63})+'
 QUOTED_SENDER = (r'\b(?:from|von|de|da|van|fra|från) ?: *(?:mailto:|[^:]){0,160}?' + AN_ADDRESS + r'(?:mailto:|[^:]){0,160}?'
-                 r'\b(?:sent|date|to|gesendet|datum|envoyé|enviado|fecha|inviato|data|verzonden|sendt|skickat) ?:'
-                 r'|' + AN_ADDRESS + r'[>\])]* *(?:wrote|a écrit|ha scritto|escribió|schreef|skrev) ?:'
+                 r'\b(?:sent|date|to|gesendet|datum|envoyé|enviad[ao](?: em)?|para|fecha|inviato|data|verzonden|sendt|skickat) ?:'
+                 r'|' + AN_ADDRESS + r'[>\])]* *(?:wrote|a écrit|ha scritto|escribió|escreveu|schreef|skrev) ?:'
                  r'|\b(?:schrieb|skrev|schreef) (?:mailto:|[^:]){0,120}?' + AN_ADDRESS + r'[>\])]* ?:'
                  r'|\bdon[\'’]?t often get e-?mail from ' + AN_ADDRESS)
 # A mailing program's footer says where the mail went: "This email was sent to you@example.com". That is the address the
