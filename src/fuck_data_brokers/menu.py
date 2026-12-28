@@ -1,8 +1,9 @@
 """Manual mode, for humans: the paged menu."""
 
+import json
 from contextlib import suppress
 
-from . import commands, errors, intro, pages, prompts, roster, screens, storage, tracker
+from . import commands, intro, pages, prompts, roster, screens, storage, tracker
 
 print = screens.show
 
@@ -20,8 +21,11 @@ MENU = [('setup', 'Set up or edit my details', commands.do_setup), ('brokers', '
 
 
 def menu():
-    with suppress(errors.Oops, OSError):  # an unreadable state file is explained when a step needs it
-        screens.use(storage.load())
+    # Only to pick the language, so the state is not opened for work here: a step that needs it loads it and explains a bad file.
+    saved = {}
+    with suppress(OSError, ValueError):
+        saved = json.loads((storage.home() / 'state.json').read_text(encoding='utf-8'))
+    screens.use(saved if isinstance(saved, dict) else {})
     try:
         intro.show_first_run_agent()
     except KeyboardInterrupt:  # Ctrl+C skips the intro, not the tool; its own finally gives the cursor back
