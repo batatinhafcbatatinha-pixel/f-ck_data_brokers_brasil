@@ -69,7 +69,7 @@ class LetterTests(FdbCase):
         self.assertEqual(laws.PLACES['brazil'], ('Brazil', 'lgpd'))
         self.assertEqual(list(laws.PLACES)[-1], 'other', 'the catch-all stays last')
         request = self.sent_request('brazil')
-        for words in ('item IV', 'item VI', 'item IX', 'item VII', 'paragraph 2 of Article 18'):
+        for words in ('item IV', 'item VI', 'item IX', 'item VII', 'paragraph 2 of Article 18', 'paragraph 6', 'Article 19, item II'):
             self.assertIn(words, request['body'])
         self.assertNotRegex(request['body'], r'within \d+ days|fifteen days|15 days', 'the law fixes no time for deletion, so the letter claims none')
         replies.read_reply(self.state, request['ref'], 'Your request has been denied.')

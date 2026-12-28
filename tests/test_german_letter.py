@@ -127,7 +127,7 @@ class GermanLetterTests(FdbCase):
 
     def test_the_shipped_list_marks_german_speaking_brokers(self):
         registry.MORE_LIST = self.more
-        marked = {key: b for key, b in registry.read_more().items() if b.get('language')}
+        marked = {key: b for key, b in registry.read_more().items() if b.get('language') == 'de'}
         self.assertIn('more-az-direct', marked)
         self.assertNotIn('more-az-direct-ag', marked, 'the Swiss law needs a letter of its own')
         self.assertTrue(all(b['language'] == 'de' and 'eu' in b['only'] and b['email'] for b in marked.values()))

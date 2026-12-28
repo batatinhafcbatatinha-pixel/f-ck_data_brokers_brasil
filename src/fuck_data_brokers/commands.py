@@ -10,7 +10,7 @@ import sys
 import urllib.request
 from pathlib import Path
 
-from . import VERSION, addresses, batch, cloudmail, coverage, errors, formcheck, inbound, kinds, laws, mailsettings, outbound, pages, person, prompts, records, regions, registry, replies, roster, storage, telecom, templates, tracker
+from . import VERSION, addresses, batch, cloudmail, coverage, errors, formcheck, inbound, kinds, laws, mailsettings, outbound, pages, person, portuguese, prompts, records, regions, registry, replies, roster, storage, telecom, templates, tracker
 
 
 def pick_place(default):
@@ -136,6 +136,17 @@ def do_setup(state, mail=None, remember=False):
 
 def do_language(state, language):
     profile = person.need_profile(state)
+    if language == 'pt' or language == 'en' and person.law_of(state) == portuguese.LAW:
+        if person.law_of(state) != portuguese.LAW:
+            raise errors.Oops('The Portuguese letters are only for people who chose Brazil in setup. Letters for the place you chose stay as they are.')
+        profile.pop('language', None)
+        if language == 'en':
+            profile['language'] = language
+        rewritten = len(tracker.redraft(state))
+        print('As cartas para empresas brasileiras agora saem em português. As de empresas de fora continuam em inglês.' if language == 'pt'
+              else 'Letters to Brazilian companies are now written in English. To go back, run "setup --language pt".')
+        print(str(rewritten) + (' carta(s) ainda não enviada(s) reescrita(s).' if language == 'pt' else ' unsent letter' + 's' * (rewritten != 1) + ' written again.'))
+        return
     if language == 'de' and person.law_of(state) not in templates.GERMAN_LAWS:
         raise errors.Oops('The German letter is only for people who chose the European Union or Austria in setup. Letters for the place you chose stay as they are.')
     profile.pop('language', None)

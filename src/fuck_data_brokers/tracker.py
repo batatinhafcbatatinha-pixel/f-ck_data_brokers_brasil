@@ -122,7 +122,7 @@ def business_ok(state, broker, want, key=''):
 def write_letter(profile, broker, key, law, ref, forms, everything=False):
     """A first letter, or the text for the broker's own form. A platform letter asks for everything only when told to."""
     if forms:
-        return laws.LAW_NAME[law] + ' [' + ref + ']', templates.form_text(profile, law, ref, key)
+        return templates.form_title(profile, broker, law) + ' [' + ref + ']', templates.form_text(profile, law, ref, key, broker)
     return templates.first_letter(profile, broker, law, ref, everything if key.startswith('app-') else 'tel' if telecom.is_tel(key) else None)
 
 
@@ -156,10 +156,10 @@ def redraft(state):
             del state['requests'][ref]
             continue
         mine = telecom.with_phone(state, request['broker'], person.for_broker(profile, broker))
-        if templates.ID_WALL in request['body']:
+        if templates.says_id_wall(request['body']) and mine.get('language') == 'de':
             mine = dict(mine, language='')
         subject, body = write_letter(mine, broker, request['broker'], law, ref, forms, templates.APP_ALL in request['body'])
-        if not forms and templates.ID_WALL in request['body']:  # it goes by email because their form demanded ID, and still says so
+        if not forms and templates.says_id_wall(request['body']):  # it goes by email because their form demanded ID, and still says so
             body = templates.with_id_wall(body, ref)
         if (subject, body, law) == (request['subject'], request['body'], request['law']):
             continue
@@ -265,7 +265,7 @@ def send_all(state, limit=20, password=None, interactive=False, first_letters=Tr
         if bounced:  # as a bounce reply: their form if they have one, otherwise the address is dead
             records.clear_mail(state, lambda m: m['ref'] == item['ref'], sent=False)
             request['bounced_to'] = item['to']
-            request.update(state='form', via='form', body=templates.form_text(profile, request['law'], item['ref'], request['broker'])) if addresses.form_url(state['brokers'][request['broker']]) else request.update(state='bounced')
+            request.update(state='form', via='form', body=templates.form_text(profile, request['law'], item['ref'], request['broker'], state['brokers'][request['broker']])) if addresses.form_url(state['brokers'][request['broker']]) else request.update(state='bounced')
             records.log(request, 'Bounced: ' + item['to'] + ' does not exist.')
             done.append(item['ref'] + ' (bounced: ' + item['to'] + ' does not exist)')
             storage.save(state)
@@ -390,7 +390,7 @@ def form_demands_id(state, ref):
         return replies.read_reply(state, request['ref'], 'Your form requires a government-issued photo ID.')
     result = {'ref': request['ref'], 'broker': broker['name'], 'kind': 'wants_id', 'answer': None}
     if broker.get('email'):
-        subject, body = templates.first_letter(dict(profile, language=''), broker, request['law'], request['ref'])
+        subject, body = templates.first_letter(dict(profile, language='') if profile.get('language') == 'de' else profile, broker, request['law'], request['ref'])
         body = templates.with_id_wall(body, request['ref'])
         request.pop('via', None)
         request.update(state='draft', subject=subject, body=body, draft=outbound.write_draft(profile, broker['email'], subject, body, request['ref'], 'request'))

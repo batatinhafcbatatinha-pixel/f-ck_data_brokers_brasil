@@ -112,7 +112,7 @@ class BrokerListTests(FdbCase):
         self.assertTrue(shipped)
         for entry in shipped:
             self.assertEqual(sorted(set(entry) - {'name', 'email', 'website', 'rights_url', 'evidence', 'checked', 'only', 'business', 'request_subject', 'language'}), [], entry['name'])
-            self.assertIn(entry.get('language', 'de'), ('de',), entry['name'] + ': a language the tool has a reviewed letter in')
+            self.assertIn(entry.get('language', 'de'), ('de', 'pt'), entry['name'] + ': a language the tool has a reviewed letter in')
             self.assertRegex(entry['evidence'], r'^https://', entry['name'] + ' says where it was read')
             self.assertTrue(set(entry.get('only', [])) <= set(laws.PLACES), entry['name'])
             if 'eu' in entry.get('only', []):

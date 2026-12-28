@@ -1,6 +1,6 @@
 """The letters: first requests, reminders, answers to excuses and the final notice."""
 
-from . import clock, errors, laws, optouts, person, regions
+from . import clock, errors, laws, optouts, person, portuguese, regions
 
 
 def details(profile):
@@ -156,6 +156,8 @@ def first_letter(profile, broker, law, ref, everything=None):
         kind = 'marketing' if broker.get('category') == 'marketing' else 'profile'
         title, _ = optouts.template(regions.PLACES[profile['place']], kind=kind)
         return title + ' / Privacy Request [' + ref + ']', regional_body(profile, law, ref, broker)
+    if everything is None and portuguese.chosen(profile, broker, law):
+        return portuguese.first_letter(profile, broker, ref, where(profile))
     if everything is None and law in GERMAN_LAWS and profile.get('language') == broker.get('language') == 'de':
         subject, body = german_letter(profile, ref)
         # A subject the company asks for on its own pages is used whatever the language of the letter (issue 24).
@@ -181,6 +183,8 @@ def tel_keep(broker):
 
 
 def reminder_letter(profile, broker, law, request):
+    if portuguese.chosen(profile, broker, law):
+        return portuguese.reminder_letter(profile, broker, request)
     local = []
     if profile.get('place') in regions.PLACES:
         if broker.get('mode') == 'named':
@@ -213,6 +217,8 @@ CCPA_OPT_OUT = 'California\'s regulations (11 CCR section 7026) do not allow a b
 
 
 def answer_letter(profile, broker, law, request, kind):
+    if portuguese.chosen(profile, broker, law):
+        return portuguese.answer_letter(profile, broker, request, kind)
     parts = ['To the privacy contact at ' + broker['name'] + ',', '', 'This concerns my privacy request ' + request['ref'] + ' of ' + clock.day(request['sent_at']) + '.', '', ANSWERS[kind]]
     if broker.get('regional') and broker.get('mode') == 'named' and kind in ('wants_id', 'refused'):
         parts[-1] = ('Please review only the contact details and purpose specified in my original request. '
@@ -227,6 +233,8 @@ def answer_letter(profile, broker, law, request, kind):
 
 def partial_letter(profile, broker, request, kind, missing):
     """A follow-up to a confirmation that named only some of the addresses: it names only the ones left out."""
+    if portuguese.chosen(profile, broker, request['law']):
+        return portuguese.partial_letter(profile, broker, request, kind, missing)
     said = {'done': 'confirmed that it was carried out', 'no_record': 'said you hold no record'}[kind]
     those = ' and '.join(missing) if len(missing) < 3 else ', '.join(missing[:-1]) + ' and ' + missing[-1]
     return 'Re: ' + request['subject'], '\n'.join([
@@ -240,6 +248,8 @@ def partial_letter(profile, broker, request, kind, missing):
 
 def search_again_letter(profile, broker, request, given):
     """A follow-up to "no data under that email address" (issue 258). It repeats only what the first letter already gave."""
+    if portuguese.chosen(profile, broker, request['law']):
+        return portuguese.search_again_letter(profile, broker, request, given)
     those = ' and '.join(given) if len(given) < 3 else ', '.join(given[:-1]) + ' and ' + given[-1]
     return 'Re: ' + request['subject'], '\n'.join([
         'To the privacy contact at ' + broker['name'] + ',', '',
@@ -256,6 +266,8 @@ def final_notice(profile, broker, law, request):
     regulator = laws.REGULATOR[law][0]
     if not regulator:
         raise errors.Oops(laws.REGULATOR[law][1])
+    if portuguese.chosen(profile, broker, law):
+        return portuguese.final_notice(profile, broker, request, laws.NOTICE_DAYS)
     deadline = clock.day(clock.now() + laws.NOTICE_DAYS * clock.DAY)
     return 'Re: ' + request['subject'], '\n\n'.join([
         'To the privacy contact at ' + broker['name'] + ',',
@@ -267,11 +279,17 @@ def final_notice(profile, broker, law, request):
     ])
 
 
-def form_text(profile, law, ref, key=''):
+def form_title(profile, broker, law):
+    return portuguese.FORM_TITLE if portuguese.chosen(profile, broker, law) else laws.LAW_NAME[law]
+
+
+def form_text(profile, law, ref, key='', broker=None):
     if profile.get('place') in regions.PLACES:
         return regional_body(profile, law, ref, regions.reviewed(profile['place']).get(key))
     if regions.private_form({}, key):
         return 'Please remove my own matching record and stop sharing it. Reference ' + ref + '.'
+    if portuguese.chosen(profile, broker, law):
+        return portuguese.form_text(profile, ref, key)
     if key == 'more-serasa':
         return ('Sign in and use section 2 of the preferences page. Choose “Quero interromper” to stop '
                 'sharing and processing for targeted offers, then confirm. “Quero retomar” restarts it. '
@@ -290,5 +308,11 @@ ID_WALL = 'Your web form will not accept this request without a government ident
 
 def with_id_wall(body, ref):
     """A first letter that goes by email because the broker's form demanded ID says why, just before its reference.
-    That is written in English only, so `body` has to be the English letter."""
+    The German letter has no such words, so `body` has to be the English or the Portuguese one."""
+    if '\n\nReferência: ' + ref in body:
+        return body.replace('\n\nReferência: ' + ref, '\n\n' + portuguese.ID_WALL + '\n\nReferência: ' + ref)
     return body.replace('\n\nReference ' + ref + '.', '\n\n' + ID_WALL + '\n\nReference ' + ref + '.')
+
+
+def says_id_wall(body):
+    return ID_WALL in body or portuguese.ID_WALL in body

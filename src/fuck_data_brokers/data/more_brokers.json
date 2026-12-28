@@ -1,5 +1,5 @@
 {
- "about": "Data brokers that are on no official registry. Each entry needs a name, a privacy email or a privacy page, and a link to evidence that the company sells, rents or shares personal information. Every address here was read on the company's own pages on the date in \"checked\". A company that holds people of one place only lists it in \"only\" (the place names this tool uses, such as \"eu\"), and nobody living elsewhere is made to write to it. A company that sells the contact details of people at work (name, job, work email and phone, for sales teams) has \"business\": true, and nobody writes to it unless they turn that on. A company that answers in German has \"language\": \"de\", and gets the German letter from people who chose it. Entries are reviewed before they are merged. \"looked_at\" names companies that were checked and not added, with the reason, so nobody checks them twice. \"dead\" lists registry addresses that cannot receive mail, or that answer they are not read for privacy requests or cannot match a request that names a person, or whose company says on its own pages that it takes requests only through its form or by phone, with the reason; the company takes the address another registry lists for it. \"found\" gives, by registry key, the address read on the company's own pages for a company the registries leave with no working address, or only the request page when the company takes requests nowhere else; a working registry address always wins. \"same\" says, by registry key, that two entries are one company when a typo keeps their names from matching. \"left_out\" gives the reason a company receives no letters or form sheets. \"also\" lists its other registry keys. For services that match people by browser, device or other pseudonymous identifiers, \"identifier_step\" explains how to use the \"rights_url\" yourself. These links appear under \"more\".",
+ "about": "Data brokers that are on no official registry. Each entry needs a name, a privacy email or a privacy page, and a link to evidence that the company sells, rents or shares personal information. Every address here was read on the company's own pages on the date in \"checked\". A company that holds people of one place only lists it in \"only\" (the place names this tool uses, such as \"eu\"), and nobody living elsewhere is made to write to it. A company that sells the contact details of people at work (name, job, work email and phone, for sales teams) has \"business\": true, and nobody writes to it unless they turn that on. A company that answers in German has \"language\": \"de\", and gets the German letter from people who chose it. A Brazilian company has \"language\": \"pt\", and its letters and form texts are in Portuguese unless the person chose English. Entries are reviewed before they are merged. \"looked_at\" names companies that were checked and not added, with the reason, so nobody checks them twice. \"dead\" lists registry addresses that cannot receive mail, or that answer they are not read for privacy requests or cannot match a request that names a person, or whose company says on its own pages that it takes requests only through its form or by phone, with the reason; the company takes the address another registry lists for it. \"found\" gives, by registry key, the address read on the company's own pages for a company the registries leave with no working address, or only the request page when the company takes requests nowhere else; a working registry address always wins. \"same\" says, by registry key, that two entries are one company when a typo keeps their names from matching. \"left_out\" gives the reason a company receives no letters or form sheets. \"also\" lists its other registry keys. For services that match people by browser, device or other pseudonymous identifiers, \"identifier_step\" explains how to use the \"rights_url\" yourself. These links appear under \"more\".",
  "brokers": [
   {
    "name": "Acxiom Deutschland GmbH",
@@ -50,7 +50,8 @@
    "only": [
     "brazil"
    ],
-   "checked": "2026-12-02"
+   "checked": "2026-12-02",
+   "language": "pt"
   },
   {
    "name": "Aura Media Group Limited (YourOffers)",
@@ -117,7 +118,8 @@
    "only": [
     "brazil"
    ],
-   "checked": "2026-12-02"
+   "checked": "2026-12-02",
+   "language": "pt"
   },
   {
    "name": "Blue Volt Marketing Ltd (UK Best Offers)",
@@ -202,7 +204,8 @@
    "only": [
     "brazil"
    ],
-   "checked": "2026-12-02"
+   "checked": "2026-12-02",
+   "language": "pt"
   },
   {
    "name": "Corpdata Ltd",
@@ -291,7 +294,8 @@
    "only": [
     "brazil"
    ],
-   "checked": "2026-12-02"
+   "checked": "2026-12-02",
+   "language": "pt"
   },
   {
    "name": "Data Mixx Limited (DML Connect)",
@@ -751,7 +755,8 @@
    "only": [
     "brazil"
    ],
-   "checked": "2026-12-02"
+   "checked": "2026-12-02",
+   "language": "pt"
   },
   {
    "name": "RB Information Services",
@@ -2837,7 +2842,8 @@
    "only": [
     "brazil"
    ],
-   "checked": "2026-12-15"
+   "checked": "2026-12-15",
+   "language": "pt"
   },
   {
    "name": "Conexum Pty Ltd",

@@ -64,8 +64,8 @@ def take(state, found):
             records.log(request, 'The list now gives ' + broker['email'] + ' for requests: the same letter is ready to go there.')
         elif broker and not broker['email'] and addresses.form_url(broker) and request['state'] == 'draft' and request.get('via') != 'form':
             request.pop('draft', None)
-            request.update(via='form', subject=laws.LAW_NAME[request['law']] + ' [' + request['ref'] + ']',
-                           body=templates.form_text(person.need_profile(state), request['law'], request['ref'], request['broker']))
+            request.update(via='form', subject=templates.form_title(person.need_profile(state), broker, request['law']) + ' [' + request['ref'] + ']',
+                           body=templates.form_text(person.need_profile(state), request['law'], request['ref'], request['broker'], broker))
             records.log(request, 'The list now gives only their form: written as a form sheet.')
         elif broker and broker['email'] and request['state'] == 'draft' and (
                 old_addresses.get(request['broker']) != broker['email'] or old_subjects.get(request['broker']) != broker.get('request_subject')):

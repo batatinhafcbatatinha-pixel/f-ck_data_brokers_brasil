@@ -3,7 +3,7 @@
 import json
 import re
 
-from . import addresses, clock, errors, formcheck, inbound, laws, outbound, person, records, regions, registry, storage, telecom, templates, tracker
+from . import addresses, clock, errors, formcheck, inbound, laws, outbound, person, portuguese, records, regions, registry, storage, telecom, templates, tracker
 
 
 # A listing can disappear while the broker still keeps the data (issue 157).
@@ -878,7 +878,7 @@ def about(state, ref):
 def our_letters(state, request):
     """Everything this tool writes on a request, in its current words, the way a broker would quote it back."""
     profile, broker, law, ref = person.for_broker(state['profile'], state['brokers'][request['broker']]), state['brokers'][request['broker']], request['law'], request['ref']
-    letters = [request['subject'], request['body'], templates.form_text(profile, law, ref, request['broker']), templates.ID_WALL]
+    letters = [request['subject'], request['body'], templates.form_text(profile, law, ref, request['broker'], broker), templates.ID_WALL, portuguese.ID_WALL]
     letters += [templates.first_letter(profile, broker, law, ref, everything)[1] for everything in (None, True, False)]
     if request.get('sent_at'):
         letters += [templates.reminder_letter(profile, broker, law, request)[1]] + [templates.answer_letter(profile, broker, law, request, kind)[1] for kind in templates.ANSWERS]
@@ -942,7 +942,7 @@ def left_out(profile, theirs, original):
     given, theirs = person.lookup_emails(profile), re.sub(QUOTED_SENDER + '|' + SENT_TO, ' ', ' '.join(str(theirs).split()), flags=re.I)
     # Only names still on the profile and already in the sent letter may go back out.
     listed = {line.split(': ', 1)[1].lower() for line in original.splitlines()
-              if line.strip().startswith(('Email address: ', 'Other email address: '))}
+              if line.strip().startswith(('Email address: ', 'Other email address: ', 'E-mail: ', 'Outro e-mail: '))}
     given = [a for a in given if a.lower() in listed]
     named = [a for a in given if names_address(theirs, a)]
     if len(given) < 2 or not named or len(named) == len(given) or re.search(ALL_ADDRESSES, str(theirs), re.I):
@@ -966,7 +966,7 @@ def one_email_only(profile, theirs, original):
     """The addresses to ask about again when "nothing held" rests on a search by one email address and the letter gave
     others. Empty when they looked further, or when the only address they were given is the one they searched."""
     listed = {line.split(': ', 1)[1].lower() for line in original.splitlines()
-              if line.strip().startswith(('Email address: ', 'Other email address: '))}
+              if line.strip().startswith(('Email address: ', 'Other email address: ', 'E-mail: ', 'Outro e-mail: '))}
     given = [a for a in person.lookup_emails(profile) if a.lower() in listed]
     if not given or (len(given) < 2 and not profile.get('reply_only')):
         return []
@@ -1082,7 +1082,7 @@ def read_reply(state, ref, text, automatic=False):
         # You are right here, so filling their form beats arguing about it by email: the form they named, not just their home page.
         if kind == 'use_form' and request.get('via') != 'form':
             request['email_body'] = request['body']
-        request.update(state='form', via='form', body=templates.form_text(profile, request['law'], ref, request['broker']))
+        request.update(state='form', via='form', body=templates.form_text(profile, request['law'], ref, request['broker'], broker))
         link = formcheck.form_link(text, broker, person.for_broker(profile, broker), ref) if kind == 'use_form' and not broker.get('regional') else ''  # a link carrying your per-broker address is yours alone too
         if link:
             if link != request.get('form_url'):
